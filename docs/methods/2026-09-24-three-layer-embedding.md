@@ -30,9 +30,9 @@ Hands are described with skeleton-independent measures of finger and palm postur
 
 Each object is measured from its own mesh, using its main axes and a cross-section profile along its length. These give the working end, such as a spoon's bowl, and a region to hold; for objects that carry food or drink, they are also meant to identify the side that must face up. Handle thickness and overall shape suggest a rough kind of grip. These are geometric estimates that guide behavior, not ground truth, and none has been signed off by the author.
 
-## Exchange with the world-generation project AIWG
+## Exchange with a scene generation tool
 
-AIWG, the author's world-generation project also shown on the project website, is meant to supply the same kind of object description for what it generates; this project owns the contract and uses the records at runtime. The contract covers records for objects, hand states and motion meanings, and each record states where it came from. It specifies that invalid records are refused one by one, that author approval can never be imported and is given only through the author's own tools, and that hand data applies only to the skeleton family it was measured on. Only the kinds of records and the rules for accepting them are described here; the contract itself stays private. No record produced by AIWG exists yet.
+A separate scene generation tool by the author is meant to supply the same kind of object description for what it generates; this project owns the contract and uses the records at runtime. The contract covers records for objects, hand states and motion meanings, and each record states where it came from. It specifies that invalid records are refused one by one, that author approval can never be imported and is given only through the author's own tools, and that hand data applies only to the skeleton family it was measured on. Only the kinds of records and the rules for accepting them are described here; the contract itself stays private. No record produced by that tool exists yet.
 
 ## Runtime behavior while holding and using
 
