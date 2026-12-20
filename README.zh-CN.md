@@ -103,6 +103,8 @@ AINPC 研究游戏角色的即兴回应与作者控制如何共存。我以 Unre
 
 [按日期整理的方法说明](docs/methods/README.md) · [原型导览](docs/PROTOTYPE_GUIDE.md) · [版本范围](docs/VERSION_SCOPE.md)
 
+[AIWG](https://github.com/Shawn200212/AI-World-Generator)
+
 [公开范围](DISCLOSURE.md) · [图片清单](docs/public-media.json) · [权利与署名](RIGHTS_AND_CREDITS.md)
 
 概览更新于 2026 年 11 月 9 日。正文、概念图、场景图和实验台截图与项目网页保持一致。本仓用于研究介绍，不是可运行工程或完整研究材料。

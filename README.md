@@ -103,6 +103,8 @@ Guests and service staff inhabit the same environment. Their relationships provi
 
 [Dated method notes](docs/methods/README.md) · [Prototype guide](docs/PROTOTYPE_GUIDE.md) · [Version scope](docs/VERSION_SCOPE.md)
 
+[AIWG](https://github.com/Shawn200212/AI-World-Generator)
+
 [Disclosure](DISCLOSURE.md) · [Image inventory](docs/public-media.json) · [Rights and credits](RIGHTS_AND_CREDITS.md)
 
 Overview updated 9 November 2026. The narrative, conceptual figure, scene images and test-bench screenshot mirror the project website. This repository is a research overview, not a runnable project or a complete research artifact.
